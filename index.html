@@ -1,0 +1,22 @@
+`<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lab Monitor</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <header><h1 id="title">Lab Monitor</h1><div id="tools" hidden><button class="round" data-act="out" aria-label="Sign out">⎋</button><button class="round" data-act="add" aria-label="Add equipment">＋</button></div></header>
+  <main id="view"></main>
+  <nav id="nav" hidden></nav>
+</div>
+<dialog id="modal"><form id="form"></form></dialog>
+<div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
